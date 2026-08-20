@@ -1,0 +1,150 @@
+/**
+ * AgentDeploy Docs — Brand colors matched to marketplace design system
+ * Primary: #3B66FF (bright blue)
+ * Secondary: #5B4EFF (purple)
+ * Success: #55EBAB (teal/green)
+ * Background dark: #0B0C10
+ */
+
+:root {
+  --ifm-color-primary: #3b66ff;
+  --ifm-color-primary-dark: #2f55e0;
+  --ifm-color-primary-darker: #2a4fd4;
+  --ifm-color-primary-darkest: #2342af;
+  --ifm-color-primary-light: #4f76ff;
+  --ifm-color-primary-lighter: #5a80ff;
+  --ifm-color-primary-lightest: #7a99ff;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(59, 102, 255, 0.1);
+
+  /* Custom brand variables */
+  --ad-accent-secondary: #5b4eff;
+  --ad-success: #55ebab;
+  --ad-gradient: linear-gradient(135deg, #3b66ff, #5b4eff);
+  --ad-gradient-light: linear-gradient(135deg, #4f76ff, #7b6eff);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #4f76ff;
+  --ifm-color-primary-dark: #3b66ff;
+  --ifm-color-primary-darker: #3559e8;
+  --ifm-color-primary-darkest: #2a4ac9;
+  --ifm-color-primary-light: #6a8aff;
+  --ifm-color-primary-lighter: #7a99ff;
+  --ifm-color-primary-lightest: #9ab1ff;
+  --docusaurus-highlighted-code-line-bg: rgba(79, 118, 255, 0.15);
+
+  /* Dark mode background to match marketplace */
+  --ifm-background-color: #0b0c10;
+  --ifm-background-surface-color: #141722;
+}
+
+/* Navbar styling */
+.navbar {
+  background-color: #0f1320;
+  border-bottom: 1px solid #1f222c;
+}
+
+[data-theme='dark'] .navbar {
+  background-color: #0f1320;
+  border-bottom: 1px solid #1f222c;
+}
+
+.navbar__logo {
+  margin-right: 0.5rem;
+}
+
+.navbar__title {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Footer styling */
+.footer {
+  background-color: #0f1320;
+  border-top: 1px solid #1f222c;
+}
+
+.footer__link-item {
+  color: #9ca3af;
+}
+
+.footer__link-item:hover {
+  color: #3b66ff;
+}
+
+.footer__title {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Hero section */
+.hero {
+  background: linear-gradient(135deg, #0b0c10 0%, #141722 50%, #0f1320 100%);
+  color: #ffffff;
+}
+
+.hero__title {
+  background: linear-gradient(135deg, #3b66ff, #5b4eff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.hero__subtitle {
+  color: #9ca3af;
+  font-size: 1.25rem;
+}
+
+/* Buttons */
+.button--secondary {
+  background: linear-gradient(135deg, #3b66ff, #5b4eff);
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.button--secondary:hover {
+  background: linear-gradient(135deg, #4f76ff, #7b6eff);
+  color: #ffffff;
+}
+
+/* Card hover effects on homepage */
+.card-link {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Sidebar */
+[data-theme='dark'] .menu {
+  background-color: #0f1320;
+}
+
+.menu__link {
+  color: #9ca3af;
+}
+
+.menu__link--active {
+  color: #3b66ff;
+  font-weight: 600;
+}
+
+.menu__link:hover {
+  color: #3b66ff;
+}
+
+/* Code blocks */
+[data-theme='dark'] {
+  --ifm-code-background: #121725;
+}
+
+/* Table of contents */
+.table-of-contents__link {
+  color: #9ca3af;
+}
+
+.table-of-contents__link--active {
+  color: #3b66ff;
+  font-weight: 600;
+}
